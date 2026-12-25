@@ -1,13 +1,13 @@
-const last_update = "Last update: 23rd November 2026";
+const last_update = "Last update: 25th December 2026";
 document.getElementById("last_update").textContent = last_update;
 
 document.addEventListener('keydown', function(event) {
-    if (event.target.tagName === 'TEXTAREA' && 
-        event.target.getAttribute('tabfix') === 'true' && 
+    if (event.target.tagName === 'TEXTAREA' &&
+        event.target.getAttribute('tabfix') === 'true' &&
         event.key === 'Tab') {
-        
+
         event.preventDefault();
-        
+
         const textarea = event.target;
         const start = textarea.selectionStart;
         const end = textarea.selectionEnd;
